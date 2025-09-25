@@ -1,1 +1,2 @@
 # passwordscanner
+Cybersecurity Mini Toolkit is a Python desktop app that combines a Password Strength Checker and a Network Scanner in one interface. It evaluates password strength in real-time and scans a given IP range to list devices with their IP and MAC addresses. Easy to download and run—just install Python and the scapy module, open the script, and use the simple GUI for quick security checks. Ideal for beginners to learn GUI development and basic cybersecurity concepts.
